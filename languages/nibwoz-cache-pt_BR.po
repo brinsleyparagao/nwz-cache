@@ -1,0 +1,2253 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NIBWOZ Cache\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-30T15:54:50+00:00\n"
+"PO-Revision-Date: 2026-11-30T15:54:50+00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: nibwoz-cache\n"
+
+#. Plugin Name of the plugin
+#: nibwoz-cache.php
+msgid "NIBWOZ Cache"
+msgstr "NIBWOZ Cache"
+
+#. Description of the plugin
+#: nibwoz-cache.php
+msgid ""
+"Public page cache, sitemap preloading and optional HTML, CSS and JavaScript "
+"optimizations."
+msgstr ""
+"Cache de páginas públicas, pré-carregamento por sitemap e otimizações "
+"opcionais de HTML, CSS e JavaScript."
+
+#: includes/Admin.php:39
+msgid "Home"
+msgstr "Início"
+
+#: includes/Admin.php:40 includes/Admin.php:571
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/Admin.php:41 includes/Admin.php:644
+msgid "Optimization"
+msgstr "Otimização"
+
+#: includes/Admin.php:42 includes/Admin.php:540 includes/Admin.php:716
+msgid "Preload"
+msgstr "Pré-carregamento"
+
+#: includes/Admin.php:43 includes/Admin.php:818
+msgid "Diagnostics"
+msgstr "Diagnóstico"
+
+#: includes/Admin.php:44 includes/Admin.php:878
+msgid "About"
+msgstr "Sobre"
+
+#: includes/Admin.php:49 includes/Admin.php:448
+msgid "NWZ Cache"
+msgstr "NWZ Cache"
+
+#: includes/Admin.php:57
+msgid "Settings"
+msgstr "Configurações"
+
+#: includes/Admin.php:75
+msgid "Generating critical CSS. This can take up to 30 seconds…"
+msgstr "Gerando CSS crítico. Isso pode levar até 30 segundos…"
+
+#: includes/Admin.php:76
+msgid "Testing connection…"
+msgstr "Testando conexão…"
+
+#: includes/Admin.php:77
+msgid "The request failed. Reload the page and try again."
+msgstr "A requisição falhou. Recarregue a página e tente de novo."
+
+#: includes/Admin.php:78
+msgid "Example copied."
+msgstr "Exemplo copiado."
+
+#: includes/Admin.php:81 includes/Admin.php:387
+msgid "Never"
+msgstr "Nunca"
+
+#: includes/Admin.php:82 includes/Admin.php:790
+msgid "None"
+msgstr "Nenhum"
+
+#: includes/Admin.php:83 includes/Admin.php:770
+msgid "of"
+msgstr "de"
+
+#: includes/Admin.php:95
+msgid "You are not allowed to perform this action."
+msgstr "Você não tem permissão para esta ação."
+
+#: includes/Admin.php:109
+msgctxt "word typed to confirm restoring the default settings"
+msgid "RESET"
+msgstr "RESTAURAR"
+
+#: includes/Admin.php:123
+msgid "Invalid section."
+msgstr "Seção inválida."
+
+#: includes/Admin.php:130
+msgid ""
+"Choose at least one sitemap for preloading. The previous choice was kept."
+msgstr ""
+"Escolha pelo menos um sitemap para o pré-carregamento. A escolha anterior "
+"foi mantida."
+
+#: includes/Admin.php:134
+msgid "Settings saved."
+msgstr "Configurações salvas."
+
+#: includes/Admin.php:136
+msgid ""
+"Warning: the early delivery configuration could not be written. The cache "
+"keeps working through the PHP layer."
+msgstr ""
+"Aviso: a configuração da camada antecipada não pôde ser gravada. O cache "
+"continua pela camada PHP."
+
+#: includes/Admin.php:141
+msgid "The running job was cancelled."
+msgstr "A execução em andamento foi cancelada."
+
+#: includes/Admin.php:143
+msgid ""
+"Preload turned off: pages enter the cache when the first visitor opens each "
+"one."
+msgstr ""
+"Pré-carregamento desligado: as páginas entram no cache quando o primeiro "
+"visitante abre cada uma."
+
+#. translators: %d: number of sitemaps.
+#: includes/Admin.php:148 includes/Admin.php:230
+msgid "No sitemap found."
+msgstr "Nenhum sitemap encontrado."
+
+#. translators: %d: number of sitemaps.
+#: includes/Admin.php:148 includes/Admin.php:230
+#, php-format
+msgid "%d sitemap found."
+msgid_plural "%d sitemaps found."
+msgstr[0] "%d sitemap encontrado."
+msgstr[1] "%d sitemaps encontrados."
+
+#: includes/Admin.php:153
+msgid "setting that changes the public output"
+msgstr "configuração que altera a saída pública"
+
+#: includes/Admin.php:154
+msgid "The cache was cleared because the change affects the delivered pages."
+msgstr "O cache foi limpo porque a mudança altera as páginas entregues."
+
+#: includes/Admin.php:169
+msgid "manual purge"
+msgstr "limpeza manual"
+
+#: includes/Admin.php:170
+msgid ""
+"Cache cleared. Pages will be generated again on the next visits; old files "
+"are removed in the background."
+msgstr ""
+"Cache limpo. As páginas serão geradas de novo nas próximas visitas; os "
+"arquivos antigos são removidos em segundo plano."
+
+#: includes/Admin.php:170
+msgid ""
+"The pages folder could not be moved. Check the permissions of wp-"
+"content/cache."
+msgstr ""
+"Não foi possível mover a pasta de páginas. Verifique as permissões em wp-"
+"content/cache."
+
+#: includes/Admin.php:177
+msgid "Enter a full address of this site."
+msgstr "Informe um endereço completo deste site."
+
+#. translators: %d: number of files.
+#: includes/Admin.php:181
+msgid "That address was not in the cache."
+msgstr "Esse endereço não estava no cache."
+
+#. translators: %d: number of files.
+#: includes/Admin.php:181
+#, php-format
+msgid "%d file removed."
+msgid_plural "%d files removed."
+msgstr[0] "%d arquivo removido."
+msgstr[1] "%d arquivos removidos."
+
+#: includes/Admin.php:187
+msgid "advanced-cache.php installed and verified."
+msgstr "advanced-cache.php instalado e conferido."
+
+#: includes/Admin.php:193
+msgid ""
+"Drop-in removed. The cache keeps working through the plugin's PHP layer."
+msgstr "Drop-in removido. O cache continua pela camada PHP do plugin."
+
+#: includes/Admin.php:193
+msgid "The file does not belong to NIBWOZ Cache or could not be removed."
+msgstr "O arquivo não pertence ao NIBWOZ Cache ou não pôde ser removido."
+
+#: includes/Admin.php:199
+msgid "WP_CACHE set to true in wp-config.php. A protected backup was created."
+msgstr ""
+"WP_CACHE definido como true no wp-config.php. Um backup protegido foi "
+"criado."
+
+#: includes/Admin.php:208
+msgid "Preload started. It keeps running even with this screen closed."
+msgstr "Pré-carregamento iniciado. Ele continua mesmo com esta tela fechada."
+
+#: includes/Admin.php:212
+msgid "Preload restarted from scratch."
+msgstr "Pré-carregamento reiniciado do zero."
+
+#: includes/Admin.php:216
+msgid "Preload paused."
+msgstr "Pré-carregamento pausado."
+
+#: includes/Admin.php:220
+msgid "Preload resumed."
+msgstr "Pré-carregamento retomado."
+
+#: includes/Admin.php:224
+msgid "Preload cancelled."
+msgstr "Pré-carregamento cancelado."
+
+#: includes/Admin.php:233
+msgid "Invalid action."
+msgstr "Ação inválida."
+
+#: includes/Admin.php:242
+msgid ""
+"Critical CSS result removed. The home page loads its stylesheets normally "
+"again."
+msgstr ""
+"Resultado de CSS crítico removido. A página inicial volta a carregar as "
+"folhas normalmente."
+
+#. translators: %s: confirmation word.
+#: includes/Admin.php:250
+#, php-format
+msgid "Type %s to confirm."
+msgstr "Digite %s para confirmar."
+
+#: includes/Admin.php:255
+msgid "restore of the default settings"
+msgstr "restauração das configurações padrão"
+
+#: includes/Admin.php:256
+msgid ""
+"Default settings restored and cache cleared. Drop-in, WP_CACHE and the "
+"preload queue were not changed."
+msgstr ""
+"Configurações padrão restauradas e cache limpo. Drop-in, WP_CACHE e fila de "
+"pré-carregamento não foram alterados."
+
+#: includes/Admin.php:262
+msgid "Metrics recalculated."
+msgstr "Métricas recalculadas."
+
+#: includes/Admin.php:262
+msgid ""
+"The count did not finish within the time limit; the numbers are partial."
+msgstr "A contagem não terminou no tempo limite; os números são parciais."
+
+#: includes/Admin.php:267
+msgid "Session expired or not allowed."
+msgstr "Sessão expirada ou sem permissão."
+
+#: includes/Admin.php:392
+msgid "Idle"
+msgstr "Parado"
+
+#: includes/Admin.php:393
+msgid "Reading sitemaps"
+msgstr "Lendo sitemaps"
+
+#: includes/Admin.php:394
+msgid "Warming pages"
+msgstr "Aquecendo páginas"
+
+#: includes/Admin.php:395
+msgid "Paused"
+msgstr "Pausado"
+
+#: includes/Admin.php:396
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#: includes/Admin.php:397
+msgid "Finished"
+msgstr "Concluído"
+
+#: includes/Admin.php:403
+msgid "already cached"
+msgstr "já estava no cache"
+
+#: includes/Admin.php:404
+msgid "stored"
+msgstr "armazenada"
+
+#: includes/Admin.php:405
+msgid "response sets a cookie"
+msgstr "resposta define cookie"
+
+#: includes/Admin.php:406
+msgid "private Cache-Control"
+msgstr "Cache-Control privado"
+
+#: includes/Admin.php:407
+msgid "marked as not cacheable"
+msgstr "marcada como não armazenável"
+
+#: includes/Admin.php:408
+msgid "password protected"
+msgstr "protegida por senha"
+
+#: includes/Admin.php:409
+msgid "page type not cacheable"
+msgstr "tipo de página não armazenável"
+
+#: includes/Admin.php:410
+msgid "cart, checkout or account"
+msgstr "carrinho, checkout ou conta"
+
+#: includes/Admin.php:411
+msgid "excluded path"
+msgstr "caminho excluído"
+
+#: includes/Admin.php:412
+msgid "system path"
+msgstr "caminho do sistema"
+
+#: includes/Admin.php:413
+msgid "has a query string"
+msgstr "tem query string"
+
+#: includes/Admin.php:414
+msgid "status other than 200"
+msgstr "status diferente de 200"
+
+#: includes/Admin.php:415
+msgid "page larger than the limit"
+msgstr "página maior que o limite"
+
+#: includes/Admin.php:416
+msgid "refused by an integration"
+msgstr "recusada por integração"
+
+#: includes/Admin.php:417
+msgid "incomplete HTML"
+msgstr "HTML incompleto"
+
+#: includes/Admin.php:418
+msgid "CSP with nonce"
+msgstr "CSP com nonce"
+
+#: includes/Admin.php:419
+msgid "not stored"
+msgstr "não armazenada"
+
+#: includes/Admin.php:420
+msgid "response without the plugin header"
+msgstr "resposta sem o cabeçalho do plugin"
+
+#: includes/Admin.php:421
+msgid "different host"
+msgstr "host diferente"
+
+#: includes/Admin.php:422
+msgid "path not cacheable"
+msgstr "caminho não armazenável"
+
+#: includes/Admin.php:423
+msgid "non-canonical address"
+msgstr "endereço não canônico"
+
+#: includes/Admin.php:424
+msgid "page type without a known canonical address"
+msgstr "tipo de página sem endereço canônico conhecido"
+
+#: includes/Admin.php:425
+msgid "response varies by header"
+msgstr "resposta varia por cabeçalho"
+
+#: includes/Admin.php:435
+msgid "You are not allowed to access this page."
+msgstr "Você não tem permissão para acessar esta página."
+
+#. translators: %s: version number.
+#: includes/Admin.php:451
+#, php-format
+msgid "Version %s"
+msgstr "Versão %s"
+
+#: includes/Admin.php:453
+msgid "NWZ Cache sections"
+msgstr "Seções do NWZ Cache"
+
+#: includes/Admin.php:457
+msgid "Save settings"
+msgstr "Salvar configurações"
+
+#: includes/Admin.php:458
+msgid "Unsaved changes"
+msgstr "Alterações não salvas"
+
+#: includes/Admin.php:460
+msgid "There are unsaved changes on this screen."
+msgstr "Há alterações não salvas nesta tela."
+
+#: includes/Admin.php:489
+msgid "Preload in progress."
+msgstr "Pré-carregamento em andamento."
+
+#: includes/Admin.php:489
+msgid "Follow"
+msgstr "Acompanhar"
+
+#: includes/Admin.php:498
+msgid "Overview"
+msgstr "Visão geral"
+
+#: includes/Admin.php:499 includes/Admin.php:531 includes/Admin.php:573
+msgid "Page cache"
+msgstr "Cache de páginas"
+
+#: includes/Admin.php:500
+msgid ""
+"Real state of the cache, the delivery and the optimizations of this site."
+msgstr "Estado real do cache, da entrega e das otimizações deste site."
+
+#: includes/Admin.php:502
+msgid "Clear all cache"
+msgstr "Limpar todo o cache"
+
+#: includes/Admin.php:502
+msgid "Clear all stored pages?"
+msgstr "Limpar todas as páginas armazenadas?"
+
+#: includes/Admin.php:506
+msgid "Early"
+msgstr "Antecipada"
+
+#: includes/Admin.php:507 includes/Admin.php:838
+msgid "Plugin PHP layer"
+msgstr "Camada PHP do plugin"
+
+#: includes/Admin.php:508 includes/Admin.php:726 includes/Admin.php:838
+msgid "Off"
+msgstr "Desligada"
+
+#: includes/Admin.php:511
+msgid "Operational status"
+msgstr "Estado operacional"
+
+#: includes/Admin.php:511
+msgid "Cache on"
+msgstr "Cache ligado"
+
+#: includes/Admin.php:511
+msgid "Cache off"
+msgstr "Cache desligado"
+
+#: includes/Admin.php:511
+msgid "Eligible public pages are stored."
+msgstr "Páginas públicas elegíveis são armazenadas."
+
+#: includes/Admin.php:511
+msgid "No page is stored."
+msgstr "Nenhuma página é armazenada."
+
+#: includes/Admin.php:512
+msgid "Delivery layer"
+msgstr "Camada de entrega"
+
+#: includes/Admin.php:512
+msgid "advanced-cache.php serves before WordPress loads."
+msgstr "advanced-cache.php serve antes do WordPress carregar."
+
+#: includes/Admin.php:512
+msgid "Goes through PHP and the start of WordPress."
+msgstr "Passa por PHP e pelo início do WordPress."
+
+#: includes/Admin.php:513
+msgid "Stored pages"
+msgstr "Páginas armazenadas"
+
+#: includes/Admin.php:513
+msgid "Not measured yet."
+msgstr "Ainda não medido."
+
+#. translators: %s: date.
+#: includes/Admin.php:513
+#, php-format
+msgid "Measured %s"
+msgstr "Medido em %s"
+
+#. translators: %s: date.
+#: includes/Admin.php:514
+msgid "Storage"
+msgstr "Armazenamento"
+
+#. translators: %s: size limit.
+#: includes/Admin.php:514
+#, php-format
+msgid "Limit: %s"
+msgstr "Limite: %s"
+
+#: includes/Admin.php:517
+msgid "Lifetime and purging"
+msgstr "Validade e limpeza"
+
+#: includes/Admin.php:522
+msgid "Lifetime of each page"
+msgstr "Validade de cada página"
+
+#. translators: %d: number of hours.
+#: includes/Admin.php:522
+#, php-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d hora"
+msgstr[1] "%d horas"
+
+#. translators: %d: number of hours.
+#: includes/Admin.php:523
+msgid "Last global purge"
+msgstr "Última limpeza global"
+
+#. translators: %d: number of hours.
+#. translators: 1: date, 2: milliseconds.
+#: includes/Admin.php:523 includes/Admin.php:831
+msgid "None recorded"
+msgstr "Nenhuma registrada"
+
+#: includes/Admin.php:524
+msgid "Next maintenance"
+msgstr "Próxima manutenção"
+
+#: includes/Admin.php:529
+msgid "Active features"
+msgstr "Recursos ativos"
+
+#: includes/Admin.php:532 includes/Admin.php:592
+msgid "Early delivery"
+msgstr "Entrega antecipada"
+
+#: includes/Admin.php:533
+msgid "Minified HTML"
+msgstr "HTML minificado"
+
+#: includes/Admin.php:534
+msgid "Minified CSS"
+msgstr "CSS minificado"
+
+#: includes/Admin.php:535
+msgid "Combined CSS"
+msgstr "CSS concatenado"
+
+#: includes/Admin.php:536
+msgid "Minified JS"
+msgstr "JS minificado"
+
+#: includes/Admin.php:537
+msgid "Combined JS"
+msgstr "JS concatenado"
+
+#: includes/Admin.php:538
+msgid "Selective defer"
+msgstr "Defer seletivo"
+
+#: includes/Admin.php:539
+msgid "Selective delay"
+msgstr "Delay seletivo"
+
+#: includes/Admin.php:541
+msgid "Extra lazy loading"
+msgstr "Lazy loading extra"
+
+#: includes/Admin.php:542
+msgid "Critical CSS"
+msgstr "CSS crítico"
+
+#: includes/Admin.php:545 includes/Admin.php:830
+msgid "active"
+msgstr "ativo"
+
+#: includes/Admin.php:545 includes/Admin.php:830
+msgid "inactive"
+msgstr "inativo"
+
+#: includes/Admin.php:549
+msgid "Measured metrics"
+msgstr "Métricas medidas"
+
+#: includes/Admin.php:550
+msgid "Recalculate now"
+msgstr "Recalcular agora"
+
+#: includes/Admin.php:553
+msgid ""
+"No measurement yet. Maintenance calculates the numbers every hour, or use "
+"“Recalculate now”."
+msgstr ""
+"Ainda não há medição. A manutenção calcula os números a cada hora, ou use "
+"“Recalcular agora”."
+
+#: includes/Admin.php:558
+msgid "Stored size"
+msgstr "Tamanho armazenado"
+
+#: includes/Admin.php:559
+msgid "Bytes saved by HTML optimization"
+msgstr "Bytes reduzidos pela otimização de HTML"
+
+#. translators: 1: bytes, 2: percentage, 3: number of samples.
+#: includes/Admin.php:559
+#, php-format
+msgid "%1$s (%2$s%%) in %3$d sample(s)"
+msgstr "%1$s (%2$s%%) em %3$d amostra(s)"
+
+#. translators: 1: bytes, 2: percentage, 3: number of samples.
+#: includes/Admin.php:559
+msgid "No sample with savings"
+msgstr "Nenhuma amostra com redução"
+
+#. translators: 1: bytes, 2: percentage, 3: number of samples.
+#: includes/Admin.php:560
+msgid "Average time to generate a page"
+msgstr "Tempo médio para gerar uma página"
+
+#. translators: 1: milliseconds, 2: number of samples.
+#: includes/Admin.php:560
+#, php-format
+msgid "%1$s ms in %2$d sample(s)"
+msgstr "%1$s ms em %2$d amostra(s)"
+
+#. translators: 1: milliseconds, 2: number of samples.
+#: includes/Admin.php:560
+msgid "No samples"
+msgstr "Sem amostras"
+
+#. translators: 1: milliseconds, 2: number of samples.
+#: includes/Admin.php:561
+msgid "Avoided requests and hit rate"
+msgstr "Requisições evitadas e taxa de acerto"
+
+#. translators: 1: milliseconds, 2: number of samples.
+#: includes/Admin.php:561
+msgid ""
+"Not measured: early delivery does not log hits, to avoid writing to disk on "
+"every visit."
+msgstr ""
+"Não medidas: a entrega antecipada não registra acessos, para não gravar em "
+"disco a cada visita."
+
+#: includes/Admin.php:562
+msgid "Count"
+msgstr "Contagem"
+
+#: includes/Admin.php:562
+msgid "Complete"
+msgstr "Completa"
+
+#: includes/Admin.php:562
+msgid "Partial (time limit)"
+msgstr "Parcial (tempo limite)"
+
+#: includes/Admin.php:571
+msgid "Storage and delivery"
+msgstr "Armazenamento e entrega"
+
+#: includes/Admin.php:571
+msgid "Lifetime rules, exclusions and the layer that delivers the pages."
+msgstr "Regras de validade, exclusões e a camada que entrega as páginas."
+
+#: includes/Admin.php:574
+msgid "Store public pages"
+msgstr "Armazenar páginas públicas"
+
+#: includes/Admin.php:574
+msgid ""
+"GET only, logged-out visitor, no query string, HTTP 200, HTML, no session "
+"cookies and no Set-Cookie."
+msgstr ""
+"Somente GET, visitante desconectado, sem query string, HTTP 200, HTML, sem "
+"cookies de sessão e sem Set-Cookie."
+
+#: includes/Admin.php:576
+msgid "Lifetime"
+msgstr "Validade"
+
+#: includes/Admin.php:576
+msgid ""
+"After this the page is generated again. Plugin forms that use nonces on "
+"public pages may fail on pages older than 12 hours."
+msgstr ""
+"Depois disso a página é gerada de novo. Formulários de plugins que usam "
+"nonce em páginas públicas podem falhar em páginas com mais de 12 horas."
+
+#: includes/Admin.php:576
+msgid "hours"
+msgstr "horas"
+
+#: includes/Admin.php:577
+msgid "Storage limit"
+msgstr "Limite de armazenamento"
+
+#: includes/Admin.php:577
+msgid "Above it, the oldest pages go first."
+msgstr "Acima dele, as páginas mais antigas saem primeiro."
+
+#: includes/Admin.php:578
+msgid "Maximum size per page"
+msgstr "Tamanho máximo por página"
+
+#: includes/Admin.php:578
+msgid "Larger pages are not stored."
+msgstr "Páginas maiores não são armazenadas."
+
+#: includes/Admin.php:580
+msgid "Exclusions"
+msgstr "Exclusões"
+
+#: includes/Admin.php:581
+msgid "Excluded paths"
+msgstr "Caminhos excluídos"
+
+#: includes/Admin.php:581
+msgid ""
+"One per line, starting with /. Without *, it works as a prefix. With *, the "
+"pattern must match the whole path."
+msgstr ""
+"Um por linha, começando com /. Sem *, vale como prefixo. Com *, o padrão "
+"precisa casar com o caminho inteiro."
+
+#: includes/Admin.php:582
+msgid "Cookies that prevent caching"
+msgstr "Cookies que impedem o cache"
+
+#: includes/Admin.php:582
+msgid ""
+"Cookie name prefixes, one per line. Login, post password, comment and cart "
+"cookies are already recognized."
+msgstr ""
+"Prefixos de nomes de cookies, um por linha. Login, senha de post, comentário"
+" e carrinho já são reconhecidos."
+
+#: includes/Admin.php:585
+msgid ""
+"Always excluded: admin, login, .php files, REST API, AJAX, cron, previews, "
+"password-protected posts, cart, checkout and account."
+msgstr ""
+"Sempre excluídos: administração, login, arquivos .php, REST API, AJAX, cron,"
+" pré-visualizações, posts com senha, carrinho, checkout e conta."
+
+#: includes/Admin.php:587
+msgid "Detected by integration:"
+msgstr "Detectados por integração:"
+
+#: includes/Admin.php:592
+msgid ""
+"With the advanced-cache.php drop-in and WP_CACHE active, the page leaves the"
+" cache before WordPress loads plugins and theme. Without them, the plugin "
+"delivers through its own PHP layer, as soon as it loads."
+msgstr ""
+"Com o drop-in advanced-cache.php e WP_CACHE ativos, a página sai do cache "
+"antes de o WordPress carregar plugins e tema. Sem eles, o plugin entrega "
+"pela própria camada PHP, logo que é carregado."
+
+#: includes/Admin.php:594
+msgid "1. Feature configured"
+msgstr "1. Recurso configurado"
+
+#: includes/Admin.php:594
+msgid "Page cache is turned on in the settings."
+msgstr "O cache de páginas está ligado nas configurações."
+
+#: includes/Admin.php:595
+msgid "2. File installed"
+msgstr "2. Arquivo instalado"
+
+#. translators: %s: owner.
+#: includes/Admin.php:595
+#, php-format
+msgid ""
+"There is an advanced-cache.php from another component (%s). It will not be "
+"changed."
+msgstr ""
+"Existe um advanced-cache.php de outro componente (%s). Ele não será "
+"alterado."
+
+#. translators: %s: owner.
+#: includes/Admin.php:595
+msgid "wp-content/advanced-cache.php with the NIBWOZ Cache marker."
+msgstr "wp-content/advanced-cache.php com o marcador do NIBWOZ Cache."
+
+#. translators: %s: owner.
+#: includes/Admin.php:596
+msgid "3. File up to date"
+msgstr "3. Arquivo atualizado"
+
+#. translators: %s: owner.
+#: includes/Admin.php:596
+msgid "Content identical to this version and this plugin path."
+msgstr "Conteúdo idêntico ao desta versão e deste caminho do plugin."
+
+#: includes/Admin.php:597
+msgid "4. Requirements met"
+msgstr "4. Requisitos atendidos"
+
+#: includes/Admin.php:598
+msgid "5. Delivery actually active"
+msgstr "5. Entrega efetivamente ativa"
+
+#: includes/Admin.php:598
+msgid ""
+"The drop-in was loaded in this request and the configuration is up to date."
+msgstr ""
+"O drop-in foi carregado nesta requisição e a configuração está em dia."
+
+#: includes/Admin.php:598
+msgid "Cache responses still go through the plugin's PHP layer."
+msgstr "As respostas do cache ainda passam pela camada PHP do plugin."
+
+#: includes/Admin.php:602 includes/Admin.php:841 includes/Admin.php:842
+#: includes/Admin.php:855
+msgid "yes"
+msgstr "sim"
+
+#: includes/Admin.php:602 includes/Admin.php:841 includes/Admin.php:842
+#: includes/Admin.php:855
+msgid "no"
+msgstr "não"
+
+#: includes/Admin.php:607
+msgid "Update drop-in"
+msgstr "Atualizar drop-in"
+
+#: includes/Admin.php:607
+msgid "Install drop-in"
+msgstr "Instalar drop-in"
+
+#: includes/Admin.php:610
+msgid "Set WP_CACHE in wp-config.php"
+msgstr "Definir WP_CACHE no wp-config.php"
+
+#: includes/Admin.php:610
+msgid ""
+"The plugin will create a protected backup and change wp-config.php. "
+"Continue?"
+msgstr ""
+"O plugin vai criar um backup protegido e alterar o wp-config.php. Continuar?"
+
+#: includes/Admin.php:613
+msgid "Remove drop-in"
+msgstr "Remover drop-in"
+
+#: includes/Admin.php:617
+msgid "wp-config.php is not writable. Add this line right after <?php:"
+msgstr ""
+"O wp-config.php não permite gravação. Adicione esta linha logo após <?php:"
+
+#: includes/Admin.php:621
+msgid "Clear one address"
+msgstr "Limpar um endereço"
+
+#: includes/Admin.php:623
+msgid "Full address"
+msgstr "Endereço completo"
+
+#: includes/Admin.php:623
+msgid "Clear address"
+msgstr "Limpar endereço"
+
+#: includes/Admin.php:628
+msgid "WP_CACHE defined literally as true."
+msgstr "WP_CACHE definido literalmente como true."
+
+#: includes/Admin.php:629
+msgid "WP_CACHE defined literally as false."
+msgstr "WP_CACHE definido literalmente como false."
+
+#: includes/Admin.php:630
+msgid "WP_CACHE is not defined in wp-config.php."
+msgstr "WP_CACHE não está definido no wp-config.php."
+
+#: includes/Admin.php:631
+msgid "WP_CACHE is defined more than once. Fix it manually."
+msgstr "WP_CACHE está definido mais de uma vez. Corrija manualmente."
+
+#: includes/Admin.php:632
+msgid ""
+"WP_CACHE uses a dynamic expression; the plugin does not change this case."
+msgstr "WP_CACHE usa uma expressão dinâmica; o plugin não altera esse caso."
+
+#: includes/Admin.php:633 includes/WpConfig.php:147
+msgid "wp-config.php was not found or cannot be read."
+msgstr "O wp-config.php não foi encontrado ou não pode ser lido."
+
+#: includes/Admin.php:634
+msgid "wp-config.php has a syntax error when read."
+msgstr "O wp-config.php tem erro de sintaxe na leitura."
+
+#: includes/Admin.php:638
+msgid ""
+"The value loaded in this process differs from the file (another definition "
+"or opcode cache)."
+msgstr ""
+"O valor carregado neste processo é diferente do arquivo (outra definição ou "
+"cache de opcode)."
+
+#: includes/Admin.php:644
+msgid "HTML, CSS, JavaScript and media"
+msgstr "HTML, CSS, JavaScript e mídia"
+
+#: includes/Admin.php:644
+msgid ""
+"Everything starts off. Turn on one feature at a time and check the site as a"
+" logged-out visitor."
+msgstr ""
+"Tudo começa desligado. Ative um recurso por vez e confira o site como "
+"visitante desconectado."
+
+#: includes/Admin.php:646
+msgid "HTML"
+msgstr "HTML"
+
+#: includes/Admin.php:647
+msgid "Minify HTML"
+msgstr "Minificar HTML"
+
+#: includes/Admin.php:647
+msgid ""
+"Collapses runs of whitespace into one character. Preserves pre, textarea, "
+"code, template, scripts and styles."
+msgstr ""
+"Reduz sequências de espaços a um caractere. Preserva pre, textarea, code, "
+"template, scripts e estilos."
+
+#: includes/Admin.php:648
+msgid "Remove HTML comments"
+msgstr "Remover comentários HTML"
+
+#: includes/Admin.php:648
+msgid ""
+"Keeps conditional comments and recognized markers (noindex, googleoff, ESI)."
+msgstr ""
+"Mantém comentários condicionais e marcadores reconhecidos (noindex, "
+"googleoff, ESI)."
+
+#: includes/Admin.php:649
+msgid "CSS"
+msgstr "CSS"
+
+#: includes/Admin.php:650
+msgid "Minify local CSS"
+msgstr "Minificar CSS local"
+
+#: includes/Admin.php:650
+msgid ""
+"Creates minified copies with rewritten URLs; the original is never changed."
+msgstr ""
+"Gera cópias minificadas com URLs reescritas; o original nunca é alterado."
+
+#: includes/Admin.php:651
+msgid "Combine adjacent stylesheets"
+msgstr "Concatenar folhas vizinhas"
+
+#: includes/Admin.php:651
+msgid ""
+"Joins consecutive stylesheets with the same media. Stylesheets with @import "
+"stay separate. Ids of combined stylesheets no longer exist."
+msgstr ""
+"Junta folhas consecutivas com o mesmo media. Folhas com @import ficam "
+"separadas. Ids das folhas unidas deixam de existir."
+
+#: includes/Admin.php:652
+msgid "CSS exclusions"
+msgstr "Exclusões de CSS"
+
+#: includes/Admin.php:652
+msgid "Handle (without -css) or part of the address, one per line."
+msgstr "Handle (sem -css) ou trecho do endereço, um por linha."
+
+#: includes/Admin.php:655
+msgid "JavaScript"
+msgstr "JavaScript"
+
+#: includes/Admin.php:656
+msgid "Minify local JavaScript"
+msgstr "Minificar JavaScript local"
+
+#: includes/Admin.php:656
+msgid ""
+"Removes comments and whitespace without touching line breaks. Skips modules,"
+" scripts with integrity and scripts from other domains."
+msgstr ""
+"Remove comentários e espaços sem tocar em quebras de linha. Ignora módulos, "
+"scripts com integrity e de outros domínios."
+
+#: includes/Admin.php:657
+msgid "Combine adjacent scripts"
+msgstr "Concatenar scripts vizinhos"
+
+#: includes/Admin.php:657
+msgid ""
+"Only classic blocking scripts, consecutive and without inline code between "
+"them. Higher risk: test carefully."
+msgstr ""
+"Somente scripts clássicos bloqueantes, consecutivos e sem código inline "
+"entre eles. Risco maior: teste com cuidado."
+
+#: includes/Admin.php:658
+msgid "JavaScript exclusions"
+msgstr "Exclusões de JavaScript"
+
+#: includes/Admin.php:658
+msgid "Handle (without -js) or part of the address, one per line."
+msgstr "Handle (sem -js) ou trecho do endereço, um por linha."
+
+#: includes/Admin.php:660
+msgid "Selective defer (handles)"
+msgstr "Defer seletivo (handles)"
+
+#: includes/Admin.php:660
+msgid ""
+"Uses the native WordPress strategy, which falls back to normal loading when "
+"there are blocking dependents or later inline code. Strategies already set "
+"are respected."
+msgstr ""
+"Usa a estratégia nativa do WordPress, que volta a carregar normalmente "
+"quando há dependentes bloqueantes ou código inline posterior. Estratégias já"
+" definidas são respeitadas."
+
+#: includes/Admin.php:661
+msgid "Selective delay (handles)"
+msgstr "Delay seletivo (handles)"
+
+#: includes/Admin.php:661
+msgid ""
+"The script and all scripts that depend on it wait for the first interaction "
+"(tap, click, key, scroll or movement) or the maximum time. Order is kept; "
+"one failure does not stop the others."
+msgstr ""
+"O script e todos os que dependem dele esperam a primeira interação (toque, "
+"clique, tecla, rolagem ou movimento) ou o tempo máximo. A ordem é mantida; "
+"uma falha não interrompe os demais."
+
+#: includes/Admin.php:662
+msgid "Maximum delay time"
+msgstr "Tempo máximo do delay"
+
+#: includes/Admin.php:662
+msgid "Delayed scripts run after this even without interaction."
+msgstr "Os scripts adiados executam depois disso mesmo sem interação."
+
+#: includes/Admin.php:662
+msgid "seconds"
+msgstr "segundos"
+
+#: includes/Admin.php:663
+msgid ""
+"Priority when a handle appears in more than one place: exclusion, then "
+"delay, then defer, then combining and minification."
+msgstr ""
+"Prioridade quando um handle aparece em mais de um lugar: exclusão, depois "
+"delay, depois defer, depois concatenação e minificação."
+
+#: includes/Admin.php:665
+msgid "Preload and lazy loading"
+msgstr "Preload e lazy loading"
+
+#: includes/Admin.php:666
+msgid "Priority fonts"
+msgstr "Fontes prioritárias"
+
+#: includes/Admin.php:666
+msgid ""
+"Up to 5 .woff2, .woff, .ttf or .otf URLs. Too much preloading competes with "
+"more important resources."
+msgstr ""
+"Até 5 URLs .woff2, .woff, .ttf ou .otf. Preload em excesso compete com "
+"recursos mais importantes."
+
+#: includes/Admin.php:667
+msgid "Priority images"
+msgstr "Imagens prioritárias"
+
+#: includes/Admin.php:667
+msgid ""
+"Up to 5 URLs (jpg, png, webp, avif, gif or svg), with high fetchpriority. "
+"Use it for the main image of the home page."
+msgstr ""
+"Até 5 URLs (jpg, png, webp, avif, gif ou svg), com fetchpriority alto. Use "
+"para a imagem principal da página inicial."
+
+#: includes/Admin.php:669
+msgid "Initial media without lazy loading"
+msgstr "Mídias iniciais sem lazy loading"
+
+#: includes/Admin.php:669
+msgid "0 keeps the WordPress default (3). Native lazy loading stays active."
+msgstr ""
+"0 mantém o padrão do WordPress (3). O lazy loading nativo continua ativo."
+
+#: includes/Admin.php:669
+msgid "items"
+msgstr "itens"
+
+#: includes/Admin.php:671
+msgid "Complete lazy loading in the HTML"
+msgstr "Completar lazy loading no HTML"
+
+#: includes/Admin.php:671
+msgid ""
+"Adds loading=\"lazy\" to theme images and iframes that lack the attribute, "
+"skipping the first ones and those marked as high priority."
+msgstr ""
+"Adiciona loading=\"lazy\" a imagens e iframes do tema que ficaram sem o "
+"atributo, pulando as primeiras e as marcadas como prioridade alta."
+
+#: includes/Admin.php:675
+msgid "Home page critical CSS"
+msgstr "CSS crítico da página inicial"
+
+#: includes/Admin.php:676
+msgid "Apply valid critical CSS"
+msgstr "Aplicar CSS crítico válido"
+
+#: includes/Admin.php:676
+msgid ""
+"Only applies a generated result that is still valid. Without a result, "
+"nothing changes."
+msgstr ""
+"Só aplica um resultado gerado e ainda válido. Sem resultado, nada muda."
+
+#: includes/Admin.php:677
+msgid "Maximum result size"
+msgstr "Tamanho máximo do resultado"
+
+#: includes/Admin.php:677
+msgid "Larger results are refused."
+msgstr "Resultados maiores são recusados."
+
+#: includes/Admin.php:682
+msgid "No result generated"
+msgstr "Nenhum resultado gerado"
+
+#: includes/Admin.php:683
+msgid "Valid result"
+msgstr "Resultado válido"
+
+#: includes/Admin.php:684
+msgid "Outdated result (not applied)"
+msgstr "Resultado desatualizado (não aplicado)"
+
+#: includes/Admin.php:685
+msgid "Last generation failed"
+msgstr "Falha na última geração"
+
+#: includes/Admin.php:687
+msgid "Generate critical CSS"
+msgstr "Gerar CSS crítico"
+
+#: includes/Admin.php:688
+msgid ""
+"Strategy: the home page is read as a visitor and the plugin keeps the rules "
+"whose selectors can match elements present. @media is preserved, so desktop "
+"and mobile are covered. It does not detect states created by JavaScript or "
+"content loaded later; when in doubt, the rule is kept. External stylesheets,"
+" stylesheets with @import or unreadable ones are not deferred. Without "
+"JavaScript, stylesheets load through <noscript>."
+msgstr ""
+"Estratégia: a página inicial é lida como visitante e o plugin mantém as "
+"regras cujos seletores podem casar com elementos presentes. @media é "
+"preservado, então desktop e celular ficam cobertos. Não identifica estados "
+"criados por JavaScript nem conteúdo carregado depois; na dúvida, a regra é "
+"mantida. Folhas externas, com @import ou ilegíveis não são adiadas. Sem "
+"JavaScript, as folhas carregam por <noscript>."
+
+#: includes/Admin.php:691
+msgid "Generated on"
+msgstr "Gerado em"
+
+#. translators: %s: seconds.
+#: includes/Admin.php:691
+#, php-format
+msgid "%s s"
+msgstr "%s s"
+
+#. translators: %s: seconds.
+#: includes/Admin.php:692
+msgid "Size"
+msgstr "Tamanho"
+
+#. translators: %s: seconds.
+#: includes/Admin.php:692
+msgid "of the original stylesheets"
+msgstr "das folhas originais"
+
+#: includes/Admin.php:693
+msgid "Stylesheets analyzed"
+msgstr "Folhas analisadas"
+
+#: includes/Admin.php:695
+msgid "Not deferred"
+msgstr "Não adiadas"
+
+#: includes/Admin.php:699
+msgid "Note"
+msgstr "Observação"
+
+#: includes/Admin.php:704
+msgid "Regenerate"
+msgstr "Regenerar"
+
+#: includes/Admin.php:704
+msgid "Generate"
+msgstr "Gerar"
+
+#: includes/Admin.php:706
+msgid "Remove result"
+msgstr "Remover resultado"
+
+#: includes/Admin.php:706
+msgid "Remove the generated critical CSS?"
+msgstr "Remover o CSS crítico gerado?"
+
+#: includes/Admin.php:716
+msgid "Sitemap warm-up"
+msgstr "Aquecimento por sitemap"
+
+#: includes/Admin.php:716
+msgid ""
+"Optional. Visits the URLs of the chosen sitemaps as a visitor, in the "
+"background, so they are already cached before the first visit."
+msgstr ""
+"Opcional. Visita as URLs dos sitemaps escolhidos como visitante, em segundo "
+"plano, para que já estejam no cache antes da primeira visita."
+
+#: includes/Admin.php:718
+msgid ""
+"DISABLE_WP_CRON is active. Preloading only advances if an external cron "
+"calls wp-cron.php or if loopback triggering works on this host."
+msgstr ""
+"DISABLE_WP_CRON está ativo. O pré-carregamento só avança se houver um cron "
+"externo chamando wp-cron.php ou se o disparo por loopback funcionar nesta "
+"hospedagem."
+
+#: includes/Admin.php:722
+msgid "Mode"
+msgstr "Modo"
+
+#: includes/Admin.php:723
+msgid "Turn on preloading"
+msgstr "Ativar pré-carregamento"
+
+#: includes/Admin.php:723
+msgid ""
+"Off: on-demand cache, each page enters the cache when the first visitor "
+"opens it, with no background visits. On: you warm the pages of the chosen "
+"sitemaps with the Start button or the automatic repetition."
+msgstr ""
+"Desligado: cache por demanda, cada página entra no cache quando o primeiro "
+"visitante a abre, sem nenhuma visita em segundo plano. Ligado: você aquece "
+"as páginas dos sitemaps escolhidos com o botão Iniciar ou pela repetição "
+"automática."
+
+#: includes/Admin.php:724
+msgid "Automatic repetition"
+msgstr "Repetição automática"
+
+#: includes/Admin.php:727
+msgid "Once every 6 hours"
+msgstr "Uma vez a cada 6 horas"
+
+#: includes/Admin.php:728
+msgid "Once every 12 hours"
+msgstr "Uma vez a cada 12 horas"
+
+#: includes/Admin.php:729
+msgid "Once a day"
+msgstr "Uma vez por dia"
+
+#: includes/Admin.php:730
+msgid "Once a week"
+msgstr "Uma vez por semana"
+
+#: includes/Admin.php:735
+msgid ""
+"Only applies with preloading on. Each repetition goes through the chosen "
+"sitemaps from the start."
+msgstr ""
+"Só vale com o pré-carregamento ligado. Cada repetição percorre os sitemaps "
+"escolhidos do início."
+
+#: includes/Admin.php:739
+msgid "Sitemaps"
+msgstr "Sitemaps"
+
+#: includes/Admin.php:740
+msgid "Save and detect again"
+msgstr "Salvar e detectar de novo"
+
+#: includes/Admin.php:742
+msgid ""
+"None detected yet. Detection reads robots.txt and tests wp-sitemap.xml, "
+"sitemap_index.xml and sitemap.xml."
+msgstr ""
+"Nenhum detectado ainda. A detecção lê o robots.txt e testa wp-sitemap.xml, "
+"sitemap_index.xml e sitemap.xml."
+
+#: includes/Admin.php:744
+msgid "Sitemaps used for preloading"
+msgstr "Sitemaps usados no pré-carregamento"
+
+#: includes/Admin.php:750
+msgid ""
+"With two SEO plugins, a site usually has two sitemaps with the same pages: "
+"check only one. Repeated URLs count once."
+msgstr ""
+"Com dois plugins de SEO, o site costuma ter dois sitemaps com as mesmas "
+"páginas: marque só um. URLs repetidas contam uma vez."
+
+#: includes/Admin.php:752
+msgid "Manual sources"
+msgstr "Fontes manuais"
+
+#: includes/Admin.php:752
+msgid ""
+"Up to 20 .xml sitemaps of this site, one per line. When filled in, it "
+"replaces the choice above. Indexes are followed up to 3 levels and 50 "
+"documents."
+msgstr ""
+"Até 20 sitemaps .xml deste site, um por linha. Quando preenchido, substitui "
+"a escolha acima. Índices são seguidos até 3 níveis e 50 documentos."
+
+#: includes/Admin.php:755
+msgid "Limits"
+msgstr "Limites"
+
+#: includes/Admin.php:756
+msgid "Maximum URLs"
+msgstr "Máximo de URLs"
+
+#: includes/Admin.php:756
+msgid "Repeated URLs count once."
+msgstr "URLs repetidas contam uma vez."
+
+#: includes/Admin.php:757
+msgid "Interval between batches"
+msgstr "Intervalo entre lotes"
+
+#: includes/Admin.php:757
+msgid "Controls the request rate to the server."
+msgstr "Controla a taxa de requisições ao servidor."
+
+#: includes/Admin.php:758
+msgid "Simultaneous requests"
+msgstr "Requisições simultâneas"
+
+#: includes/Admin.php:758
+msgid "1 is the lightest for shared hosting."
+msgstr "1 é o mais leve para hospedagem compartilhada."
+
+#: includes/Admin.php:766
+msgid "Run"
+msgstr "Execução"
+
+#: includes/Admin.php:768
+msgid ""
+"Preload is off. Pages enter the cache when the first visitor opens each one;"
+" nothing is visited in the background."
+msgstr ""
+"Pré-carregamento desligado. As páginas entram no cache quando o primeiro "
+"visitante abre cada uma; nada é visitado em segundo plano."
+
+#: includes/Admin.php:771
+msgid "Preload progress"
+msgstr "Progresso do pré-carregamento"
+
+#: includes/Admin.php:773
+msgid "Total"
+msgstr "Total"
+
+#: includes/Admin.php:773
+msgid "Processed"
+msgstr "Processados"
+
+#: includes/Admin.php:773
+msgid "Warmed"
+msgstr "Aquecidos"
+
+#: includes/Admin.php:773
+msgid "Already stored"
+msgstr "Já armazenados"
+
+#: includes/Admin.php:773
+msgid "Skipped"
+msgstr "Ignorados"
+
+#: includes/Admin.php:773
+msgid "Failures"
+msgstr "Falhas"
+
+#: includes/Admin.php:780
+msgid "Run started"
+msgstr "Início da execução"
+
+#: includes/Admin.php:781
+msgid "Run finished"
+msgstr "Fim da execução"
+
+#: includes/Admin.php:782
+msgid "Duration"
+msgstr "Duração"
+
+#: includes/Admin.php:783
+msgid "Next scheduled slice"
+msgstr "Próxima fatia agendada"
+
+#: includes/Admin.php:784
+msgid "Next automatic run"
+msgstr "Próxima execução automática"
+
+#: includes/Admin.php:784
+msgid "Not scheduled"
+msgstr "Não agendada"
+
+#: includes/Admin.php:787
+msgid "Reasons for skips and failures"
+msgstr "Motivos de ignorados e falhas"
+
+#: includes/Admin.php:797
+msgid "Recent events"
+msgstr "Ocorrências recentes"
+
+#: includes/Admin.php:803
+msgid ""
+"The work runs in slices through WP-Cron, triggered by loopback. If loopback "
+"is blocked, each slice depends on a site visit or an external cron."
+msgstr ""
+"O trabalho roda em fatias pelo WP-Cron, disparadas por loopback. Se o "
+"loopback for bloqueado, cada fatia depende de uma visita ao site ou de um "
+"cron externo."
+
+#: includes/Admin.php:806
+msgid "Start"
+msgstr "Iniciar"
+
+#: includes/Admin.php:807
+msgid "Pause"
+msgstr "Pausar"
+
+#: includes/Admin.php:808
+msgid "Resume"
+msgstr "Retomar"
+
+#: includes/Admin.php:809
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/Admin.php:810
+msgid "Restart from scratch"
+msgstr "Reiniciar do zero"
+
+#: includes/Admin.php:810
+msgid "Discard the current progress and start again?"
+msgstr "Descartar o progresso atual e começar de novo?"
+
+#: includes/Admin.php:818
+msgid "Environment and maintenance"
+msgstr "Ambiente e manutenção"
+
+#: includes/Admin.php:818
+msgid "Server, delivery and object cache conditions, without guesses."
+msgstr ""
+"Condições do servidor, da entrega e do cache de objetos, sem inferências."
+
+#: includes/Admin.php:819
+msgid "Environment"
+msgstr "Ambiente"
+
+#: includes/Admin.php:824
+msgid "Server"
+msgstr "Servidor"
+
+#: includes/Admin.php:824
+msgid "not reported"
+msgstr "não informado"
+
+#: includes/Admin.php:825
+msgid "Memory and time"
+msgstr "Memória e tempo"
+
+#: includes/Admin.php:825
+msgid "no limit"
+msgstr "sem limite"
+
+#: includes/Admin.php:826
+msgid "Cache folder"
+msgstr "Pasta de cache"
+
+#: includes/Admin.php:826
+msgid "writable"
+msgstr "gravável"
+
+#: includes/Admin.php:826
+msgid "not writable"
+msgstr "sem gravação"
+
+#: includes/Admin.php:827
+msgid "DISABLE_WP_CRON active (depends on an external cron)"
+msgstr "DISABLE_WP_CRON ativo (depende de cron externo)"
+
+#: includes/Admin.php:827
+msgid "Triggered by traffic"
+msgstr "Disparado por tráfego"
+
+#: includes/Admin.php:828
+msgid "Proxy or CDN in the current request"
+msgstr "Proxy ou CDN na requisição atual"
+
+#: includes/Admin.php:828
+msgid "No recognized header"
+msgstr "Nenhum cabeçalho reconhecido"
+
+#: includes/Admin.php:829
+msgid "Other performance plugins"
+msgstr "Outros plugins de desempenho"
+
+#: includes/Admin.php:829
+msgid "None recognized"
+msgstr "Nenhum reconhecido"
+
+#: includes/Admin.php:829
+msgid "(two page caches at the same time cause conflicts)"
+msgstr "(dois caches de página ao mesmo tempo causam conflitos)"
+
+#: includes/Admin.php:831
+msgid "Last settings save"
+msgstr "Último salvamento de configurações"
+
+#. translators: 1: date, 2: milliseconds.
+#: includes/Admin.php:831
+#, php-format
+msgid "%1$s · %2$s ms on the server"
+msgstr "%1$s · %2$s ms no servidor"
+
+#: includes/Admin.php:834
+msgid "Delivery and WP_CACHE"
+msgstr "Entrega e WP_CACHE"
+
+#: includes/Admin.php:838
+msgid "Current layer"
+msgstr "Camada atual"
+
+#: includes/Admin.php:838
+msgid "Early (advanced-cache.php)"
+msgstr "Antecipada (advanced-cache.php)"
+
+#: includes/Admin.php:839
+msgid "WP_CACHE in the file"
+msgstr "WP_CACHE no arquivo"
+
+#: includes/Admin.php:840
+msgid "WP_CACHE loaded"
+msgstr "WP_CACHE carregado"
+
+#: includes/Admin.php:840
+msgid "not defined"
+msgstr "não definido"
+
+#: includes/Admin.php:841
+msgid "Line managed by the plugin"
+msgstr "Linha gerenciada pelo plugin"
+
+#: includes/Admin.php:842
+msgid "wp-config.php writable"
+msgstr "wp-config.php gravável"
+
+#. translators: %s: version number.
+#: includes/Admin.php:843
+#, php-format
+msgid "NIBWOZ Cache %s"
+msgstr "NIBWOZ Cache %s"
+
+#. translators: %s: version number.
+#: includes/Admin.php:843 includes/Admin.php:854
+msgid "missing"
+msgstr "ausente"
+
+#. translators: %s: version number.
+#: includes/Admin.php:844
+msgid "Early delivery configuration"
+msgstr "Configuração da camada antecipada"
+
+#. translators: %s: version number.
+#: includes/Admin.php:844
+msgid "up to date"
+msgstr "em dia"
+
+#. translators: %s: version number.
+#: includes/Admin.php:844
+msgid "outdated"
+msgstr "desatualizada"
+
+#: includes/Admin.php:849
+msgid "Object cache (Redis)"
+msgstr "Cache de objetos (Redis)"
+
+#: includes/Admin.php:850
+msgid "Test connection"
+msgstr "Testar conexão"
+
+#: includes/Admin.php:851
+msgid ""
+"NIBWOZ Cache does not implement an object cache; it only shows the "
+"conditions found. Defined constants do not prove a connection."
+msgstr ""
+"O NIBWOZ Cache não implementa cache de objetos; mostra apenas as condições "
+"encontradas. Constantes definidas não comprovam conexão."
+
+#: includes/Admin.php:853
+msgid "PHP Redis extension"
+msgstr "Extensão PHP Redis"
+
+#. translators: %s: version number.
+#: includes/Admin.php:853
+#, php-format
+msgid "loaded %s"
+msgstr "carregada %s"
+
+#. translators: %s: version number.
+#: includes/Admin.php:853
+msgid "not loaded"
+msgstr "não carregada"
+
+#. translators: %s: version number.
+#: includes/Admin.php:854
+msgid "present (no header)"
+msgstr "presente (sem cabeçalho)"
+
+#: includes/Admin.php:855
+msgid "Persistent cache reported by WordPress"
+msgstr "Cache persistente informado pelo WordPress"
+
+#: includes/Admin.php:858
+msgid "Recognized constants"
+msgstr "Constantes reconhecidas"
+
+#: includes/Admin.php:858
+msgid "None defined"
+msgstr "Nenhuma definida"
+
+#: includes/Admin.php:865
+msgid "Example configuration for wp-config.php"
+msgstr "Exemplo de configuração para o wp-config.php"
+
+#: includes/Admin.php:865
+msgid "Copy example"
+msgstr "Copiar exemplo"
+
+#: includes/Admin.php:865
+msgid ""
+"Replace the example values with your server's and place the lines before "
+"“That's all, stop editing!”."
+msgstr ""
+"Substitua os valores de exemplo pelos do seu servidor e coloque as linhas "
+"antes de “That's all, stop editing!”."
+
+#: includes/Admin.php:868
+msgid "Metrics"
+msgstr "Métricas"
+
+#: includes/Admin.php:869
+msgid "Record metrics when generating pages"
+msgstr "Registrar métricas ao gerar páginas"
+
+#: includes/Admin.php:869
+msgid ""
+"Stores generation time and bytes before and after optimization in the header"
+" of each file. Cost: a few bytes per page; nothing is written on visits "
+"served by the cache."
+msgstr ""
+"Grava tempo de geração e bytes antes e depois da otimização no cabeçalho de "
+"cada arquivo. Custo: alguns bytes por página; nada é gravado nas visitas "
+"atendidas pelo cache."
+
+#: includes/Admin.php:896
+msgid "Uninstall"
+msgstr "Desinstalação"
+
+#: includes/Admin.php:917
+msgid ""
+"Cache files, the plugin's own drop-in and the managed WP_CACHE line are "
+"always removed on uninstall. This option also decides about the settings and"
+" the queue table. Site content and third-party files are never touched."
+msgstr ""
+"Arquivos de cache, o drop-in próprio e a linha WP_CACHE gerenciada são "
+"sempre removidos na desinstalação. Esta opção decide também sobre as "
+"configurações e a tabela da fila. Conteúdo do site e arquivos de terceiros "
+"nunca são tocados."
+
+#: includes/Admin.php:897
+msgid "Restore default settings"
+msgstr "Restaurar configuração padrão"
+
+#: includes/Admin.php:926
+msgid ""
+"Returns every option to the conservative default (optimizations off) and "
+"clears the cache. It does not remove the drop-in, does not change wp-"
+"config.php, and does not delete the queue or the generated critical CSS."
+msgstr ""
+"Volta todas as opções ao padrão conservador (otimizações desligadas) e limpa"
+" o cache. Não remove o drop-in, não altera o wp-config.php, não apaga a fila"
+" nem o CSS crítico gerado."
+
+#. translators: %s: confirmation word.
+#: includes/Admin.php:929
+#, php-format
+msgid "Type %s to confirm"
+msgstr "Digite %s para confirmar"
+
+#. translators: %s: error message.
+#: includes/Critical.php:67
+#, php-format
+msgid ""
+"The home page HTTPS certificate could not be validated, so nothing was "
+"generated: %s"
+msgstr ""
+"O certificado HTTPS da página inicial não pôde ser validado, então nada foi "
+"gerado: %s"
+
+#. translators: %s: error message.
+#: includes/Critical.php:69
+#, php-format
+msgid "The home page did not respond: %s"
+msgstr "A página inicial não respondeu: %s"
+
+#. translators: %d: HTTP status code.
+#: includes/Critical.php:75
+#, php-format
+msgid "The home page answered HTTP %d without usable HTML."
+msgstr "A página inicial respondeu HTTP %d sem HTML utilizável."
+
+#: includes/Critical.php:79
+msgid "No local stylesheet was found on the home page."
+msgstr "Nenhuma folha de estilo local foi encontrada na página inicial."
+
+#: includes/Critical.php:88
+msgid "Time limit reached during the analysis."
+msgstr "Tempo limite atingido durante a análise."
+
+#. translators: 1: generated size, 2: limit.
+#: includes/Critical.php:116
+#, php-format
+msgid ""
+"The result (%1$s) exceeded the configured limit (%2$s). Nothing was applied."
+msgstr ""
+"O resultado (%1$s) passou do limite configurado (%2$s). Nada foi aplicado."
+
+#: includes/Critical.php:119
+msgid "No stylesheet could be handled safely."
+msgstr "Nenhuma folha pôde ser tratada com segurança."
+
+#: includes/Critical.php:129
+msgid "The result could not be written to the cache folder."
+msgstr "Não foi possível gravar o resultado na pasta de cache."
+
+#. translators: 1: size, 2: number of stylesheets.
+#: includes/Critical.php:147
+#, php-format
+msgid "Critical CSS generated: %1$s from %2$d stylesheet(s)."
+msgstr "CSS crítico gerado: %1$s a partir de %2$d folha(s)."
+
+#: includes/Critical.php:272
+msgid "An analyzed stylesheet changed after generation."
+msgstr "Uma folha analisada mudou depois da geração."
+
+#: includes/Critical.php:272
+msgid "The set of home page stylesheets changed after generation."
+msgstr "O conjunto de folhas da página inicial mudou depois da geração."
+
+#: includes/Diagnostics.php:125
+msgid "empty"
+msgstr "vazia"
+
+#: includes/Diagnostics.php:125
+msgid "set (hidden)"
+msgstr "configurada (oculta)"
+
+#: includes/Diagnostics.php:131
+msgid "structured value"
+msgstr "valor estruturado"
+
+#: includes/Diagnostics.php:135
+msgid "another file or environment"
+msgstr "outro arquivo ou ambiente"
+
+#: includes/Diagnostics.php:179
+msgid "The PHP Redis extension is not loaded; the test was not run."
+msgstr "A extensão PHP Redis não está carregada; o teste não foi executado."
+
+#: includes/Diagnostics.php:189
+msgid "Invalid Redis host; the test was not run."
+msgstr "Host Redis inválido; o teste não foi executado."
+
+#. translators: %s: target host and port.
+#: includes/Diagnostics.php:196
+#, php-format
+msgid "No connection to %s within 1 second."
+msgstr "Sem conexão com %s em até 1 segundo."
+
+#. translators: %s: target host and port.
+#: includes/Diagnostics.php:203
+#, php-format
+msgid "Connection opened with %s, but authentication was refused."
+msgstr "Conexão aberta com %s, mas a autenticação foi recusada."
+
+#. translators: %s: target host and port.
+#: includes/Diagnostics.php:210
+#, php-format
+msgid "Error talking to %s."
+msgstr "Erro ao falar com %s."
+
+#. translators: %s: target host and port.
+#: includes/Diagnostics.php:217
+#, php-format
+msgid ""
+"Confirmed: %s accepted the connection and answered PING. This does not prove"
+" that WordPress uses this server as an object cache."
+msgstr ""
+"Comprovado: %s aceitou a conexão e respondeu PING. Isso não comprova que o "
+"WordPress usa esse servidor como cache de objetos."
+
+#. translators: %s: target host and port.
+#: includes/Diagnostics.php:219
+#, php-format
+msgid "Connection opened with %s, but PING did not get the expected answer."
+msgstr "Conexão aberta com %s, mas o PING não teve a resposta esperada."
+
+#: includes/DropIn.php:81
+msgid "unknown source"
+msgstr "origem desconhecida"
+
+#. translators: %s: name of the plugin that owns the file.
+#: includes/DropIn.php:95
+#, php-format
+msgid ""
+"There is already an advanced-cache.php from another component (%s). It was "
+"not changed."
+msgstr ""
+"Já existe um advanced-cache.php de outro componente (%s). Ele não foi "
+"alterado."
+
+#: includes/DropIn.php:101
+msgid "The early delivery configuration could not be written."
+msgstr "Não foi possível gravar a configuração da camada antecipada."
+
+#: includes/DropIn.php:107
+msgid ""
+"The wp-content folder is not writable. Create the file manually or adjust "
+"the hosting."
+msgstr ""
+"A pasta wp-content não permite gravação. Crie o arquivo manualmente ou "
+"ajuste a hospedagem."
+
+#: includes/DropIn.php:113
+msgid ""
+"Another component created an advanced-cache.php during installation. Nothing"
+" was changed."
+msgstr ""
+"Outro componente criou um advanced-cache.php durante a instalação. Nada foi "
+"alterado."
+
+#: includes/DropIn.php:126
+msgid ""
+"wp-content/advanced-cache.php could not be created (or another component "
+"created it at this moment)."
+msgstr ""
+"Não foi possível criar wp-content/advanced-cache.php (ou outro componente o "
+"criou neste instante)."
+
+#: includes/DropIn.php:131
+msgid ""
+"The file was written, but the verified content does not match the expected "
+"one."
+msgstr ""
+"O arquivo foi gravado, mas o conteúdo conferido não corresponde ao esperado."
+
+#: includes/Plugin.php:94
+msgid "plugin activation"
+msgstr "ativação do plugin"
+
+#: includes/Plugin.php:99
+msgid ""
+"NIBWOZ Cache activated. Page cache works through the PHP layer; early "
+"delivery can be installed in Tools → NWZ Cache → Cache."
+msgstr ""
+"NIBWOZ Cache ativado. O cache de páginas funciona pela camada PHP; a entrega"
+" antecipada pode ser instalada em Ferramentas → NWZ Cache → Cache."
+
+#: includes/Preload.php:117
+msgid "Every 6 hours"
+msgstr "A cada 6 horas"
+
+#: includes/Preload.php:205
+msgid "Address outside the site refused."
+msgstr "Endereço fora do site recusado."
+
+#: includes/Preload.php:208
+msgid "Redirect loop."
+msgstr "Ciclo de redirecionamento."
+
+#: includes/Preload.php:228
+msgid "Redirect without a destination."
+msgstr "Redirecionamento sem destino."
+
+#: includes/Preload.php:240
+msgid "Too many redirects."
+msgstr "Redirecionamentos demais."
+
+#: includes/Preload.php:282
+msgid "Preload is already running."
+msgstr "O pré-carregamento já está em execução."
+
+#: includes/Preload.php:285
+msgid "There is a paused run. Resume, cancel or restart it."
+msgstr "Há uma execução pausada. Retome, cancele ou reinicie."
+
+#: includes/Preload.php:288 includes/Preload.php:348
+msgid ""
+"Preload is turned off. Turn it on in the Mode section to warm the pages."
+msgstr ""
+"O pré-carregamento está desligado. Ligue-o na seção Modo para aquecer as "
+"páginas."
+
+#: includes/Preload.php:293
+msgid "No sitemap was found. Enter a source manually."
+msgstr "Nenhum sitemap foi encontrado. Informe uma fonte manualmente."
+
+#: includes/Preload.php:294
+msgid ""
+"The chosen sitemaps were not found now. Detect again and choose another one."
+msgstr ""
+"Os sitemaps escolhidos não foram encontrados agora. Detecte de novo e "
+"escolha outro."
+
+#: includes/Preload.php:330
+msgid "There is no active run to pause."
+msgstr "Não há execução ativa para pausar."
+
+#: includes/Preload.php:345
+msgid "There is no paused run."
+msgstr "Não há execução pausada."
+
+#: includes/Preload.php:362
+msgid "There is no run to cancel."
+msgstr "Não há execução para cancelar."
+
+#: includes/Preload.php:485
+msgid "sitemap document limit"
+msgstr "limite de documentos de sitemap"
+
+#: includes/Preload.php:496
+msgid "invalid sitemap or sitemap with XML entities"
+msgstr "sitemap inválido ou com entidades XML"
+
+#: includes/Preload.php:501
+msgid "maximum index depth"
+msgstr "profundidade máxima de índices"
+
+#: includes/Preload.php:513
+msgid "URL limit reached"
+msgstr "limite de URLs atingido"
+
+#: includes/Preload.php:551
+msgid "queue unavailable in the database"
+msgstr "fila indisponível no banco de dados"
+
+#. translators: %s: value entered.
+#: includes/Settings.php:130
+#, php-format
+msgid "Exclusion ignored (must start with /): %s"
+msgstr "Exclusão ignorada (precisa começar com /): %s"
+
+#. translators: %s: value entered.
+#: includes/Settings.php:133
+#, php-format
+msgid "Value ignored (invalid characters): %s"
+msgstr "Valor ignorado (caracteres inválidos): %s"
+
+#. translators: %s: value entered.
+#: includes/Settings.php:136
+#, php-format
+msgid "Invalid handle ignored: %s"
+msgstr "Handle inválido ignorado: %s"
+
+#. translators: %s: value entered.
+#: includes/Settings.php:141
+#, php-format
+msgid "Address refused: %s"
+msgstr "Endereço recusado: %s"
+
+#. translators: %d: item limit.
+#: includes/Settings.php:167
+#, php-format
+msgid "Limit of %d items reached; the extra ones were ignored."
+msgstr "Limite de %d itens atingido; os excedentes foram ignorados."
+
+#: includes/Store.php:151
+msgid "The cache folder in wp-content/cache could not be created."
+msgstr "Não foi possível criar a pasta de cache em wp-content/cache."
+
+#: includes/Store.php:154
+msgid "The cache folder exists but is not writable by PHP."
+msgstr "A pasta de cache existe, mas não permite gravação pelo PHP."
+
+#: includes/WpConfig.php:150
+msgid ""
+"wp-config.php is a symbolic link (common in automated deploys). Add the line"
+" manually in the target file."
+msgstr ""
+"O wp-config.php é um link simbólico (comum em deploys automatizados). "
+"Adicione a linha manualmente no arquivo de destino."
+
+#: includes/WpConfig.php:153
+msgid "wp-config.php or its folder is not writable. Add the line manually."
+msgstr ""
+"O wp-config.php ou a pasta dele não permitem gravação. Adicione a linha "
+"manualmente."
+
+#: includes/WpConfig.php:162
+msgid "wp-config.php does not start with the <?php tag. Nothing was changed."
+msgstr "O wp-config.php não começa com a tag <?php. Nada foi alterado."
+
+#: includes/WpConfig.php:166
+msgid ""
+"wp-config.php starts with a namespace or has a structure that prevents a "
+"safe insertion. Add the line manually."
+msgstr ""
+"O wp-config.php começa com namespace ou tem estrutura que impede a inserção "
+"segura. Adicione a linha manualmente."
+
+#: includes/WpConfig.php:174
+msgid ""
+"The WP_CACHE definition is duplicated, dynamic, or the file has a syntax "
+"error. Adjust it manually."
+msgstr ""
+"A definição de WP_CACHE está duplicada, é dinâmica ou o arquivo tem erro de "
+"sintaxe. Ajuste manualmente."
+
+#: includes/WpConfig.php:195
+msgid "wp-config.php is not writable; the NIBWOZ Cache line remained."
+msgstr ""
+"O wp-config.php não permite gravação; a linha do NIBWOZ Cache permaneceu."
+
+#: includes/WpConfig.php:217
+msgid "wp-config.php is not writable; WP_CACHE remains true."
+msgstr "O wp-config.php não permite gravação; WP_CACHE continua true."
+
+#: includes/WpConfig.php:286
+msgid "The protected folder for the backup could not be prepared."
+msgstr "Não foi possível preparar a pasta protegida para o backup."
+
+#: includes/WpConfig.php:290
+msgid "The wp-config.php backup could not be created. Nothing was changed."
+msgstr "Não foi possível criar o backup do wp-config.php. Nada foi alterado."
+
+#: includes/WpConfig.php:295
+msgid "Writing the temporary file failed. Nothing was changed."
+msgstr "Falha ao gravar o arquivo temporário. Nada foi alterado."
+
+#: includes/WpConfig.php:299
+msgid "Replacing wp-config.php failed. Nothing was changed."
+msgstr "Falha ao substituir o wp-config.php. Nada foi alterado."
+
+#. translators: %s: backup path.
+#: includes/WpConfig.php:309
+#, php-format
+msgid ""
+"The verification failed and the original content was restored. Backup: %s"
+msgstr "A conferência falhou e o conteúdo original foi restaurado. Backup: %s"
+
+#. translators: %s: PHP version.
+#: nibwoz-cache.php:33
+#, php-format
+msgid "NIBWOZ Cache requires PHP 8.3 or later. Current version: %s."
+msgstr "O NIBWOZ Cache exige PHP 8.3 ou superior. Versão atual: %s."
+
+#. translators: %s: WordPress version.
+#: nibwoz-cache.php:37
+#, php-format
+msgid "NIBWOZ Cache requires WordPress 7.0 or later. Current version: %s."
+msgstr "O NIBWOZ Cache exige WordPress 7.0 ou superior. Versão atual: %s."
+
+#. Plugin URI of the plugin
+#: nibwoz-cache.php
+msgid "https://nibwoz.com/"
+msgstr "https://nibwoz.com/"
+
+#. Author of the plugin
+#: nibwoz-cache.php
+msgid "Brinsley Aragão / NIBWOZ"
+msgstr "Brinsley Aragão / NIBWOZ"
+
+#. Author URI of the plugin
+#: nibwoz-cache.php
+msgid "https://nibwoz.com/sobre/"
+msgstr "https://nibwoz.com/sobre/"
+
+#: includes/Admin.php:877
+msgid "Information"
+msgstr "Informações"
+
+#. translators: %s: plugin name.
+#: includes/Admin.php:880
+#, php-format
+msgid "Development, environment, support and storage of %s."
+msgstr "Desenvolvimento, ambiente, suporte e armazenamento do %s."
+
+#: includes/Admin.php:881
+msgid "Development"
+msgstr "Desenvolvimento"
+
+#: includes/Admin.php:882
+msgid "Developer"
+msgstr "Desenvolvedor"
+
+#: includes/Admin.php:883
+msgid "Company"
+msgstr "Empresa"
+
+#: includes/Admin.php:884
+msgid "Installed version"
+msgstr "Versão instalada"
+
+#: includes/Admin.php:885
+msgid "Interface kit"
+msgstr "Kit de interface"
+
+#: includes/Admin.php:886
+msgid "Support and documentation"
+msgstr "Suporte e documentação"
+
+#: includes/Admin.php:887
+msgid ""
+"For questions about the plugin or services, use the official company "
+"channels."
+msgstr ""
+"Para dúvidas sobre o plugin ou os serviços, use os canais oficiais da "
+"empresa."
+
+#: includes/Admin.php:888
+msgid "Knowledge base"
+msgstr "Base de conhecimento"
+
+#: includes/Admin.php:889
+msgid "Open a ticket"
+msgstr "Abrir chamado"
+
+#: includes/Admin.php:890
+msgid "About NIBWOZ"
+msgstr "Sobre a NIBWOZ"
+
+#: includes/Admin.php:891
+msgid "Hosting, WordPress, domains, development and technical support."
+msgstr "Hospedagem, WordPress, domínios, desenvolvimento e suporte técnico."
+
+#: includes/Admin.php:892
+msgid "NIBWOZ website"
+msgstr "Site da NIBWOZ"
+
+#: includes/Admin.php:893
+msgid "About the company"
+msgstr "Conheça a empresa"
+
+#: includes/Admin.php:894
+msgid "Storage and connections"
+msgstr "Armazenamento e conexões"
+
+#: includes/Admin.php:895
+msgid "NIBWOZ privacy policy"
+msgstr "Política de privacidade da NIBWOZ"
+
+#: includes/Admin.php:900
+msgid ""
+"Settings, state and the preload queue stay in the site database (options "
+"starting with <code>nwzc_</code> and the table <code>nwzc_queue</code>). "
+"Cached pages and optimized files stay in <code>wp-content/cache/nibwoz-"
+"cache</code>."
+msgstr ""
+"As configurações, o estado e a fila de pré-carregamento ficam no banco do "
+"site (opções que começam com <code>nwzc_</code> e a tabela "
+"<code>nwzc_queue</code>). As páginas em cache e os arquivos otimizados ficam"
+" em <code>wp-content/cache/nibwoz-cache</code>."
+
+#: includes/Admin.php:901
+msgid ""
+"Preloading and critical CSS only request pages of this site. The Redis test "
+"connects only to the host set in your <code>wp-config.php</code>, and only "
+"when you click it."
+msgstr ""
+"O pré-carregamento e o CSS crítico só requisitam páginas deste site. O teste"
+" do Redis conecta apenas ao servidor definido no seu <code>wp-"
+"config.php</code>, e só quando você clica nele."
+
+#: includes/Admin.php:902
+msgid ""
+"Nothing is sent to NIBWOZ or to third parties. No tracking; the interface "
+"fonts are bundled with the plugin."
+msgstr ""
+"Nada é enviado à NIBWOZ nem a terceiros. Sem rastreamento; as fontes da "
+"interface vêm com o plugin."
+
+#: includes/Admin.php:903
+msgid ""
+"Uninstalling always removes the cache files, the plugin's own drop-in and "
+"the managed WP_CACHE line. Settings and the queue are kept unless the option"
+" below is on."
+msgstr ""
+"A desinstalação sempre remove os arquivos de cache, o drop-in próprio do "
+"plugin e a linha WP_CACHE gerenciada. As configurações e a fila são "
+"mantidas, a não ser que a opção abaixo esteja ligada."
+
+#: includes/Admin.php:917
+msgid "Delete all data on uninstall"
+msgstr "Apagar todos os dados ao desinstalar"
+
+#: includes/Admin.php:918
+msgid ""
+"Off is the safe default: settings and the preload queue are kept for a "
+"reinstall."
+msgstr ""
+"Desligado é o padrão seguro: as configurações e a fila de pré-carregamento "
+"ficam guardadas para uma reinstalação."
+
+#: includes/Admin.php:919
+msgid "Save preference"
+msgstr "Salvar preferência"
+
+#. translators: %s: confirmation word.
+#: includes/Admin.php:930
+msgid "Restore defaults"
+msgstr "Restaurar padrões"

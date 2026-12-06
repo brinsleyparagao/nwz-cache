@@ -1,0 +1,26 @@
+# Development files: kept in the local folder, never published.
+# The public repository holds only the plugin as users install it.
+/tests/
+/docs/
+/CHANGELOG.md
+
+# Build output
+*.zip
+/dist/
+
+# Dependencies installed by test tooling
+node_modules/
+vendor/
+
+# Local and environment files
+.env
+*.log
+*.bak*
+*.tmp
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

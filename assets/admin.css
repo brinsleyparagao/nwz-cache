@@ -1,0 +1,70 @@
+/*
+ * NWZ Cache: só o que é exclusivo do plugin.
+ * O visual comum vem do NIBWOZ UI (assets/nibwoz-ui/), carregado antes deste arquivo.
+ * Campos, ajudas de campo e foco (blindados contra CSS do ambiente) vêm do kit 1.3.0;
+ * nada aqui altera borda, altura, fonte ou foco dos campos.
+ */
+.nwzc .nwzc-reasons ul {
+	margin: 0;
+	padding-left: 18px;
+	list-style: disc;
+}
+
+.nwzc .nwzc-errors li {
+	overflow-wrap: anywhere;
+}
+
+/* Pré-carregamento: escolha de sitemaps e aviso de modo desligado. */
+.nwzc .nwzc-sitemaps {
+	display: grid;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.nwzc .nwzc-sitemaps legend {
+	margin-bottom: 6px;
+	padding: 0;
+	color: var(--nwz-text);
+	font-weight: 600;
+}
+
+.nwzc .nwzc-sitemaps label {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 40px;
+	padding: 8px 12px;
+	background: var(--nwz-surface-2);
+	border: 1px solid var(--nwz-stroke-2);
+	border-radius: var(--nwz-radius);
+	cursor: pointer;
+}
+
+.nwzc .nwzc-sitemaps input[type="checkbox"] {
+	flex: none;
+	margin: 0;
+}
+
+.nwzc .nwzc-sitemaps code {
+	background: transparent;
+}
+
+.nwzc .nwzc-off-note {
+	margin: 0 0 14px;
+	padding: 10px 14px;
+	color: var(--nwz-text-2);
+	background: var(--nwz-surface-2);
+	border: 1px solid var(--nwz-stroke-2);
+	border-radius: var(--nwz-radius);
+}
+
+/*
+ * Zona de perigo (Sobre → Restaurar configuração padrão): abaixo de 783 px o core dá
+ * margin-bottom: 4px aos botões e o botão fica 4 px acima do campo. Provisório até o
+ * kit NIBWOZ UI zerar essa margem em .nwz-danger-form (pendência para a conversa do kit).
+ */
+.wp-core-ui .wrap.nwz-ui.nwzc .nwz-danger-form .button {
+	margin-bottom: 0;
+}
