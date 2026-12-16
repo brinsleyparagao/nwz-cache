@@ -38,7 +38,7 @@ The screens are under **Tools > NWZ Cache**.
 | WordPress | 7.0 or later (tested up to 7.2) |
 | PHP | 8.3 or later |
 | Site type | Single site, multisite not supported |
-| Latest release | 1.3.9 |
+| Latest release | 1.3.10 |
 
 ## Installation
 

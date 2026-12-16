@@ -4,7 +4,7 @@ Tags: cache, page cache, performance, minify, preload
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.3.9
+Stable tag: 1.3.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -92,6 +92,10 @@ The plugin ships its full, readable source. Nothing is minified or obfuscated. T
 
 == Changelog ==
 
+= 1.3.10 =
+* Added: GitHub releases are published automatically from the version tag, with this version's changelog and the installation package.
+* Changed: The installation package is built from the tagged source with git archive, so it has the same files as the package attached to the release.
+
 = 1.3.9 =
 * Added: SECURITY.md with the private vulnerability reporting policy.
 * Added: CHANGELOG.md in the Keep a Changelog format.
@@ -151,6 +155,9 @@ The plugin ships its full, readable source. Nothing is minified or obfuscated. T
 * First release.
 
 == Upgrade Notice ==
+
+= 1.3.10 =
+Release and packaging only, no change to the plugin code. Data and settings are kept.
 
 = 1.3.9 =
 Documentation and packaging only, tested with WordPress 7.2. Data and settings are kept.

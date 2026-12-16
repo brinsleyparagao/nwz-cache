@@ -10,6 +10,7 @@
 !/SECURITY.md
 !/.gitignore
 !/.gitattributes
+!/.github/
 !/includes/
 !/assets/
 !/languages/

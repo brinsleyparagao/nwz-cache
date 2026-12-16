@@ -2,6 +2,14 @@
 
 All notable changes to NIBWOZ Cache are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.3.10] - 2026-12-16
+
+### Added
+- GitHub releases are published automatically from the version tag, with this version's changelog and the installation package.
+
+### Changed
+- The installation package is built from the tagged source with git archive, so it has the same files as the package attached to the release.
+
 ## [1.3.9] - 2026-12-16
 
 ### Added

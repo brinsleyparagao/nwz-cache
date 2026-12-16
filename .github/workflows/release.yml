@@ -1,0 +1,50 @@
+# Publishes a GitHub release when a version tag (vX.Y.Z) is pushed:
+# title = tag, notes = that version's section of CHANGELOG.md, asset = installation ZIP.
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - name: Get the tagged commit
+        run: git clone --quiet --depth 1 --branch "$TAG" "https://github.com/${GITHUB_REPOSITORY}.git" src
+
+      - name: Build package and notes
+        working-directory: src
+        run: |
+          set -euo pipefail
+          version="${TAG#v}"
+          main="$(grep -l '^ \* Plugin Name:' ./*.php | head -n 1)"
+          slug="$(basename "$main" .php)"
+          header="$(sed -n 's/^ \* Version:[[:space:]]*//p' "$main" | tr -d '\r')"
+          if [ "$header" != "$version" ]; then
+            echo "::error::Tag $TAG does not match the plugin header version $header."
+            exit 1
+          fi
+          # Same files as the installation package: .gitattributes export-ignore leaves the repository files out.
+          git archive --format=zip --prefix="$slug/" -o "../$slug.zip" HEAD
+          awk -v head="## [$version]" '
+            index($0, head) == 1 { found = 1; next }
+            found && (/^## \[/ || /^\[[^]]+\]: /) { exit }
+            found { print }
+          ' CHANGELOG.md | sed -e '/./,$!d' > ../notes.md
+          sed -i -e :a -e '/^\n*$/{$d;N;ba' -e '}' ../notes.md
+          if [ ! -s ../notes.md ]; then
+            echo "::error::CHANGELOG.md has no section for $version."
+            exit 1
+          fi
+          echo "SLUG=$slug" >> "$GITHUB_ENV"
+
+      - name: Publish release
+        run: gh release create "$TAG" "$SLUG.zip" --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes-file notes.md --latest
