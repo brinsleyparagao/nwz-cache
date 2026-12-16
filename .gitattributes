@@ -2,3 +2,10 @@
 *.mo binary
 *.woff2 binary
 *.png binary
+
+# Repository files: kept on GitHub, left out of the installation package
+/README.md export-ignore
+/CHANGELOG.md export-ignore
+/SECURITY.md export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore

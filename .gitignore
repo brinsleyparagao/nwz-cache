@@ -1,26 +1,25 @@
-# Development files: kept in the local folder, never published.
-# The public repository holds only the plugin as users install it.
-/tests/
-/docs/
-/CHANGELOG.md
+# Allowlist: only the plugin and the repository files are published.
+# docs/, dev/, dist/ and anything else stay in the local folder.
+/*
+!/nibwoz-cache.php
+!/uninstall.php
+!/readme.txt
+!/LICENSE
+!/README.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/.gitignore
+!/.gitattributes
+!/includes/
+!/assets/
+!/languages/
 
-# Build output
+# Never publish, even inside allowed folders
 *.zip
-/dist/
-
-# Dependencies installed by test tooling
-node_modules/
-vendor/
-
-# Local and environment files
-.env
 *.log
-*.bak*
+*.bak
 *.tmp
-
-# Editors and operating systems
-.idea/
-.vscode/
+.env
 .DS_Store
 Thumbs.db
 desktop.ini

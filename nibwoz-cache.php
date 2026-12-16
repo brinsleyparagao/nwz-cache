@@ -3,7 +3,7 @@
  * Plugin Name:       NIBWOZ Cache
  * Plugin URI:        https://nibwoz.com/
  * Description:       Public page cache, sitemap preloading and optional HTML, CSS and JavaScript optimizations.
- * Version:           1.3.8
+ * Version:           1.3.9
  * Requires at least: 7.0
  * Requires PHP:      8.3
  * Author:            Brinsley Aragão / NIBWOZ
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'NWZC_VERSION', '1.3.8' );
+define( 'NWZC_VERSION', '1.3.9' );
 define( 'NWZC_FILE', __FILE__ );
 define( 'NWZC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'NWZC_URL', plugin_dir_url( __FILE__ ) );
